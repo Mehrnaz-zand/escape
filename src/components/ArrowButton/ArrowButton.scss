@@ -1,0 +1,20 @@
+@use "../../styles/colors" as colors;
+
+.arrow-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 25px;
+  font-size: 12px;
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+
+  .arrow-icon {
+    width: 20px;
+    height: 20px;
+    vertical-align: top;
+    margin: 0 8px;
+    color: colors.$deep-green;
+  }
+}
